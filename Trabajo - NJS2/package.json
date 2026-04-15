@@ -1,0 +1,8 @@
+{
+  "name": "njs2",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "upper-case": "^2.0.2"
+  }
+}
